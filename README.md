@@ -3,3 +3,6 @@ Publier index.html, app.js, manifest.json, icon.svg et sw.js à la racine d'un d
 
 ## v0.2
 Proxy prérempli. Tracé HERE décodé, alternatives, avertissements et fourchette indicative des péages par objet toll. Les tarifs ne sont pas certifiés et les restrictions ne sont pas localisées précisément. Pas de navigation active ni de calcul réglementaire RSE. Remplacer les fichiers statiques sur GitHub ; Worker inchangé. Vérification syntaxique uniquement.
+
+## v0.3
+Comparaison cartographique, tri, essieux et poids maximal (contrôle local), détails bruts des alertes et tarifs. Les fourchettes ne constituent pas un tarif confirmé. Aucun guidage actif. Les paramètres HERE et les réponses réelles restent à valider. Remplacer les fichiers sur GitHub Pages ; conserver le Worker existant.
