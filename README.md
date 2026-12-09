@@ -6,3 +6,6 @@ Proxy prérempli. Tracé HERE décodé, alternatives, avertissements et fourchet
 
 ## v0.3
 Comparaison cartographique, tri, essieux et poids maximal (contrôle local), détails bruts des alertes et tarifs. Les fourchettes ne constituent pas un tarif confirmé. Aucun guidage actif. Les paramètres HERE et les réponses réelles restent à valider. Remplacer les fichiers sur GitHub Pages ; conserver le Worker existant.
+
+## v0.4
+Diagnostic JSON, restrictions critiques en rouge, limites de poids explicites, dédoublonnage des objets tarifaires identiques. Les catégories non fournies restent inconnues. Pas de localisation précise des restrictions ni de suggestions automatiques dans cette version. Usage de planification à l’arrêt.
